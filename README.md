@@ -18,4 +18,9 @@
   <img align="center" alt="SQLite" height="45" width="45" src="https://agents-download.skywork.ai/image/rt/3bf5921049cfca93f8aa908c3f22a136.jpg">
 </div>
 
+<div style="display: inline-block">
+  <p>Clouds</p>
+   <img align="center" alt="GoogleCLoud" height="45" width="45" src="https://raw.githubusercontent.com/CloudPremises/skill-icons/refs/heads/main/icons/GCP-Dark.svg">
+</div>
+
 Apaixonado por tecnologia, educação e por mudar a vida das pessoas através da programação.
