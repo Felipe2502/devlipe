@@ -6,7 +6,7 @@
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=gruvbox&show_icons=true)
 
-<img width="300" height="285" alt="image" src="https://github.com/user-attachments/assets/c7d5c302-58e8-42fb-b037-8a1320447e23" />
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=myusername&theme=tokyonight)
 
 ## Languages and Frameworks
 
