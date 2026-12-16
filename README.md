@@ -6,7 +6,7 @@
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=gruvbox&show_icons=true)
 
-## Tecnologias que eu uso no meu dia
+## Languages and Frameworks
 
 <div style="display: inline_block">
   <img align="center" alt="HTML" height="40" width="40" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7P9NiruM4qUZmpH-Hnyl31gDc2mts429qxU2IkTBWJg&s=10">
