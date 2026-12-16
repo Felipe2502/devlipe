@@ -6,6 +6,8 @@
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=gruvbox&show_icons=true)
 
+<img width="362" height="207" alt="image" src="https://github.com/user-attachments/assets/f106f35a-e49d-44ec-ba18-a09564fd1198" />
+
 ## Languages and Frameworks
 
 <div style="display: inline_block">
