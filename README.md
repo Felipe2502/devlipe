@@ -3,7 +3,9 @@
 Sobre mim
 
 󠁯•󠁏󠁏 Trabalho com desenvolvimento web💻, programo em HTML, CSS, JavaScript, PHP, Python e Banco de Dados.
+#
 •󠁏󠁏 Formado🧑‍🎓 em Análise e Desenvolvimento de Sistemas pela Estácio.
+#
 •󠁏󠁏 Ajudo a mudar a vida das pessoas através da programação.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipesuzart_neto)
