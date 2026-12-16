@@ -35,6 +35,8 @@ Sobre mim
    <img align="center" alt="GoogleCLoud" height="45" width="45" src="https://raw.githubusercontent.com/CloudPremises/skill-icons/refs/heads/main/icons/GCP-Dark.svg">
 </div>
 
+#
+
 Apaixonado por tecnologia, educação e por mudar a vida das pessoas através da programação.
 
 Sou desenvolvedor Front-end, Back-end, programo em HTML, CSS, JavaScript, PHP, Python, Banco de Dados.
