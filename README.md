@@ -16,7 +16,6 @@ Sobre mim
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=gruvbox&show_icons=true)
 
-<img width="312" height="219" alt="image" src="https://github.com/user-attachments/assets/f46a73d6-f0f3-4ad8-9560-765a57f6588f" />
 
 ## Languages and Frameworks
 
