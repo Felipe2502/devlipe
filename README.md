@@ -25,4 +25,5 @@
 </div>
 
 Apaixonado por tecnologia, educação e por mudar a vida das pessoas através da programação.
+
 Sou desenvolvedor Front-end, Back-end, programo em HTML, CSS, JavaScript, PHP, Python, Banco de Dados.
